@@ -1,5 +1,5 @@
 {
-  "name": "@ajaystream/mcp-server",
+  "name": "@iflow-mcp/hubspot-mcp-custom",
   "version": "0.4.0",
   "description": "MCP Server for developers building HubSpot Apps - Modified by Ajay - to include token refresh",
   "license": "MIT",
